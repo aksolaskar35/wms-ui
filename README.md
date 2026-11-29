@@ -4,9 +4,9 @@ A 5×5 warehouse with 24 storage locations. Technicians load and unload pallets,
 occupancy and history, and admins manage users. React + TypeScript UI, Django REST Framework API.
 
 - UI repository (this one): `<https://github.com/aksolaskar35/wms-api.git>`
-- API repository: `<API_REPO_URL>` ([setup README](<API_REPO_URL>#readme))
-- Hosted UI / login: `<UI_URL>`
-- Hosted API: `<API_URL>`
+- API repository: `<https://github.com/aksolaskar35/wms-api.git>` ([setup README](<API_REPO_URL>#readme))
+- Hosted UI / login: `<https://wms-ui-d3c9.onrender.com>`
+- Hosted API: `<https://wms-api-dr83.onrender.com>`
 
 Design decisions: [DESIGN.md](DESIGN.md). AI workflow and verification: [AI_USAGE.md](AI_USAGE.md).
 
